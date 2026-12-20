@@ -1,0 +1,30 @@
+{
+  "name": "biocatalystfeed",
+  "displayName": "BioCatalystFeed",
+  "version": "0.1.0",
+  "description": "Read-only biotech catalyst and regulatory data for your agent: clinical trials, FDA decision events, complete response letters, advisory committees, REMS, recalls, Health Canada submissions, PubMed papers and retraction checks, each linked to its primary source.",
+  "author": {
+    "name": "BioCatalystFeed",
+    "email": "contact@biocat.ai"
+  },
+  "homepage": "https://biocat.ai",
+  "repository": "https://github.com/biocatalystfeed/biocatalystfeed-mcp-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "biotech",
+    "biopharma",
+    "clinical-trials",
+    "fda",
+    "pdufa",
+    "catalysts",
+    "pubmed",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "biotech",
+    "clinical-trials",
+    "research"
+  ]
+}

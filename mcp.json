@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biocatalystfeed": {
+      "type": "http",
+      "url": "https://mcp.biocat.ai/mcp"
+    }
+  }
+}
