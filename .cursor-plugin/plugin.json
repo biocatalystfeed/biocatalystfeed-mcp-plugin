@@ -1,8 +1,8 @@
 {
   "name": "biocatalystfeed",
   "displayName": "BioCatalystFeed",
-  "version": "0.1.0",
-  "description": "Read-only biotech catalyst and regulatory data for your agent: clinical trials, FDA decision events, complete response letters, advisory committees, REMS, recalls, Health Canada submissions, PubMed papers and retraction checks, each linked to its primary source.",
+  "version": "0.2.0",
+  "description": "Read-only biotech catalyst and regulatory data for your agent: 30 tools covering drug and target pipelines, company and sponsor programs, FDA Orange Book and Purple Book protections, orphan designations, EMA and Health Canada decisions, SEC 8-K licensing deal terms, FDA PDUFA, AdCom, approval, CRL, recall and REMS events, ClinicalTrials.gov milestones, and PubMed papers with retraction checks, each linked to its primary source.",
   "author": {
     "name": "BioCatalystFeed",
     "email": "contact@biocat.ai"
@@ -17,6 +17,10 @@
     "clinical-trials",
     "fda",
     "pdufa",
+    "orange-book",
+    "purple-book",
+    "ema",
+    "health-canada",
     "catalysts",
     "pubmed",
     "mcp"
