@@ -2,7 +2,7 @@
   "name": "biocatalystfeed",
   "displayName": "BioCatalystFeed",
   "version": "0.2.0",
-  "description": "Read-only biotech catalyst and regulatory data for your agent: 30 tools covering drug and target pipelines, company and sponsor programs, FDA Orange Book and Purple Book protections, orphan designations, EMA and Health Canada decisions, SEC 8-K licensing deal terms, FDA PDUFA, AdCom, approval, CRL, recall and REMS events, ClinicalTrials.gov milestones, and PubMed papers with retraction checks, each linked to its primary source.",
+  "description": "Biopharma catalysts for your agent: drug pipelines, clinical trials, and FDA approval dates, each linked to its primary source.",
   "author": {
     "name": "BioCatalystFeed",
     "email": "contact@biocat.ai"
