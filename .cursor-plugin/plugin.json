@@ -2,7 +2,7 @@
   "name": "biocatalystfeed",
   "displayName": "BioCatalystFeed",
   "version": "0.2.0",
-  "description": "Biopharma catalysts for your agent: drug pipelines, clinical trials, and FDA approval dates, each linked to its primary source.",
+  "description": "Biotech and biopharma catalysts for your agent: drug pipelines, clinical trials, and FDA approval dates, each linked to its primary source.",
   "author": {
     "name": "BioCatalystFeed",
     "email": "contact@biocat.ai"
